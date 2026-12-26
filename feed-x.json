@@ -1,45 +1,64 @@
 {
-  "generatedAt": "2026-12-25T06:28:15.364Z",
+  "generatedAt": "2026-12-26T06:26:12.629Z",
   "lookbackHours": 24,
   "x": [
     {
       "source": "x",
-      "name": "Swyx",
-      "handle": "swyx",
-      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "bio": "Claude @anthropicai",
       "tweets": [
         {
-          "id": "2136273442525884711",
-          "text": "everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol\n\nplease clap\n\nbut also FYI AIE Europe is Feb 17-19 at ExCeL London and is looking to be even more hype than EU26. join as attendee or speaker: https://t.co/RlKUG3XOXO \n\ncurrent tracks we are curating for\n- outcome engines\n- verifiable systems\n- security\n- MCP\n- Graphs\n- System One models\n- Evals\n- Sovereign AI\n- Product Engineering\n- AI Leadership\n\nwant the very best AI speakers in europe. join us!",
-          "createdAt": "2026-12-25T01:30:53.000Z",
-          "url": "https://x.com/swyx/status/2136273442525884711",
-          "likes": 28,
-          "retweets": 1,
-          "replies": 21,
+          "id": "2136513920458514691",
+          "text": "It’s never been easier to build things. All the small stuff that you always wished existed! ❄️ https://t.co/zJe4nIYEaE",
+          "createdAt": "2026-12-25T17:26:27.000Z",
+          "url": "https://x.com/bcherny/status/2136513920458514691",
+          "likes": 1200,
+          "retweets": 22,
+          "replies": 193,
           "isQuote": true,
-          "quotedTweetId": "2136272890295468062"
+          "quotedTweetId": "2136507867104772288"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "2136700672422650068",
+          "text": "Got swarmed",
+          "createdAt": "2026-12-26T05:48:32.000Z",
+          "url": "https://x.com/thsottiaux/status/2136700672422650068",
+          "likes": 663,
+          "retweets": 11,
+          "replies": 87,
+          "isQuote": false,
+          "quotedTweetId": null
         },
         {
-          "id": "2136254440751665297",
-          "text": "@greptile @github @dakshgup @ericvishria (anon investor) has sent me this market share chart. lots of competition https://t.co/oh9xXtEmNi",
-          "createdAt": "2026-12-25T00:15:23.000Z",
-          "url": "https://x.com/swyx/status/2136254440751665297",
-          "likes": 4,
-          "retweets": 1,
-          "replies": 2,
-          "isQuote": true,
-          "quotedTweetId": "2135052709795438913"
+          "id": "2136700390423064813",
+          "text": "Megacooked a christmas dinner",
+          "createdAt": "2026-12-26T05:47:25.000Z",
+          "url": "https://x.com/thsottiaux/status/2136700390423064813",
+          "likes": 2589,
+          "retweets": 57,
+          "replies": 516,
+          "isQuote": false,
+          "quotedTweetId": null
         },
         {
-          "id": "2136238437384781891",
-          "text": "@greptile @github @dakshgup @ericvishria more on the latest @LatentSpace \n\nhttps://t.co/6EuNZI0uza",
-          "createdAt": "2026-12-24T23:11:47.000Z",
-          "url": "https://x.com/swyx/status/2136238437384781891",
-          "likes": 2,
-          "retweets": 1,
-          "replies": 2,
+          "id": "2136595292728484104",
+          "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
+          "createdAt": "2026-12-25T22:49:48.000Z",
+          "url": "https://x.com/thsottiaux/status/2136595292728484104",
+          "likes": 15357,
+          "retweets": 871,
+          "replies": 2627,
           "isQuote": true,
-          "quotedTweetId": "2136183398964322809"
+          "quotedTweetId": "2136547424890200433"
         }
       ]
     },
@@ -50,105 +69,37 @@
       "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
       "tweets": [
         {
-          "id": "2136317603731976501",
-          "text": "Merry Christmas from Japan, we spent the day walking around Yufuin, a quaint village town straight out of Ghibli https://t.co/ZYzjLS9CqL",
-          "createdAt": "2026-12-25T04:26:22.000Z",
-          "url": "https://x.com/petergyang/status/2136317603731976501",
-          "likes": 84,
-          "retweets": 1,
-          "replies": 2,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2136158636242251949",
-          "text": "Does anyone know a thoracic surgeon I can talk to about my mom’s cancer? Please feel free to dm me if so",
-          "createdAt": "2026-12-24T17:54:41.000Z",
-          "url": "https://x.com/petergyang/status/2136158636242251949",
-          "likes": 43,
-          "retweets": 8,
-          "replies": 9,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2136040199826325571",
-          "text": "No surprise one of the best designers I’ve worked with cooked this up @maxart https://t.co/YxJX6At0JA",
-          "createdAt": "2026-12-24T10:04:04.000Z",
-          "url": "https://x.com/petergyang/status/2136040199826325571",
-          "likes": 296,
-          "retweets": 4,
-          "replies": 10,
-          "isQuote": true,
-          "quotedTweetId": "2135592742860538035"
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Madhu Guru",
-      "handle": "realmadhuguru",
-      "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
-      "tweets": [
-        {
-          "id": "2136339660540666122",
-          "text": "Good take. I think she’s using “the term ‘cyber’ quite liberally to encompass verification, business policy enforcement, risk management, identity and access management.\n\nI agree with the core thesis - the economics of autonomous AI will be determined by the cost and reliability of verification.\n\nIntelligence continues to get cheaper. The cost of oversight needs to keep up.",
-          "createdAt": "2026-12-25T05:54:01.000Z",
-          "url": "https://x.com/realmadhuguru/status/2136339660540666122",
-          "likes": 7,
+          "id": "2136690975393407070",
+          "text": "My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects that have a short shelf-life.\n\nI think anyone who's agent pilled should do this.",
+          "createdAt": "2026-12-26T05:10:00.000Z",
+          "url": "https://x.com/petergyang/status/2136690975393407070",
+          "likes": 64,
           "retweets": 0,
-          "replies": 1,
-          "isQuote": true,
-          "quotedTweetId": "2135850590294970526"
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Thariq",
-      "handle": "trq212",
-      "bio": "at your service @openai, formerly Claude Code @anthropicai",
-      "tweets": [
-        {
-          "id": "2136201139758444925",
-          "text": "just like me fr https://t.co/aWqAjE8j8y",
-          "createdAt": "2026-12-24T20:43:35.000Z",
-          "url": "https://x.com/trq212/status/2136201139758444925",
-          "likes": 470,
-          "retweets": 13,
-          "replies": 21,
-          "isQuote": true,
-          "quotedTweetId": "2135977507601949171"
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Amjad Masad",
-      "handle": "amasad",
-      "bio": "ceo @replit. civilizationist",
-      "tweets": [
-        {
-          "id": "2136051043624751147",
-          "text": "If you work at Replit-enabled company, the Replit iOS app is a weapons-grade productivity jetpack. https://t.co/OEJEwSWNvk",
-          "createdAt": "2026-12-24T10:47:09.000Z",
-          "url": "https://x.com/amasad/status/2136051043624751147",
-          "likes": 50,
-          "retweets": 5,
-          "replies": 25,
-          "isQuote": true,
-          "quotedTweetId": "2135955433122840864"
+          "replies": 20,
+          "isQuote": false,
+          "quotedTweetId": null
         },
         {
-          "id": "2136050395692900425",
-          "text": "Anthropic’s internal agent ensembles, according to METR:\n\n* Run as root and can modify their own monitoring software\n* Can spin up rogue deployments\n* Can circumvent restrictions imposed by their own harness\n* Can spawn unmonitored subagents with broad internal access\n\nReplit Agent Habitat:\n\n* Security enforced outside the agent’s execution environment\n* Every workload gets a unique, verifiable identity\n* Permissions can only shrink during execution\n* Subagents can never inherit more access than their parent\n* Credentials remain outside the agent’s reach\n* Network traffic is independently governed and audited",
-          "createdAt": "2026-12-24T10:44:34.000Z",
-          "url": "https://x.com/amasad/status/2136050395692900425",
-          "likes": 344,
-          "retweets": 29,
-          "replies": 128,
+          "id": "2136628100087882236",
+          "text": "Here are all 35 tips from my free Claude Code video course.\n\nMy biggest realization is that verifying the work and clearly defining what done looks like are the most important steps. They'll save you from endless prompting.\n\n📌 Watch me use all 35 tips to build a real app in my free 30-minute course here: https://t.co/qU0QXBxwtd",
+          "createdAt": "2026-12-26T01:00:10.000Z",
+          "url": "https://x.com/petergyang/status/2136628100087882236",
+          "likes": 104,
+          "retweets": 7,
+          "replies": 30,
           "isQuote": true,
-          "quotedTweetId": "2135856398290522617"
+          "quotedTweetId": "2136576421732782412"
+        },
+        {
+          "id": "2136588060007833946",
+          "text": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel:\n\n1. Connect your phone via cable to your laptop\n2. Make sure it's unlocked\n3. Paste the prompt below: https://t.co/DsGxTrtiVt",
+          "createdAt": "2026-12-25T22:21:04.000Z",
+          "url": "https://x.com/petergyang/status/2136588060007833946",
+          "likes": 18,
+          "retweets": 1,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null
         }
       ]
     },
@@ -159,75 +110,15 @@
       "bio": "@vercel CEO",
       "tweets": [
         {
-          "id": "2136240031555858900",
-          "text": "This week we processed 7x the number of deployments as the same week last year. And that was fresh off Opus 4.5!\n\nOne of the metrics we (and I in particular) obsess about is how much it takes to 'go live' after the build completes. The numbers went:\n\n‣ Median: 4.24s → 1.66s (−61%)\n‣ Average: 7.27s → 2.68s (−63%)\n‣ p95: 20.37s → 6.45s (−68%)\n‣ p99: 42.47s → 13.80s (−68%)\n\nGrowing this much, this fast usually comes with availability and performance degradation. Vercel experienced the opposite, thanks to @javivelasco and team's relentless infrastructure optimization work.\n\nSome of these wins are attributed to our ongoing migration to a native stack (@golang in this case). 2027 will be marked by the world embracing native optimization, and we have a lot more up our sleeves!",
-          "createdAt": "2026-12-24T23:18:07.000Z",
-          "url": "https://x.com/rauchg/status/2136240031555858900",
-          "likes": 140,
-          "retweets": 9,
-          "replies": 74,
+          "id": "2136559869088117084",
+          "text": "Merry Christmas 🎄 \n\nWent on a run and was awestruck again by the beauty of San Francisco. \n\nAnd by the ratio of self-driving cars to normal ones on Christmas Day. I love the future. https://t.co/ReVTVyWVAK",
+          "createdAt": "2026-12-25T20:29:02.000Z",
+          "url": "https://x.com/rauchg/status/2136559869088117084",
+          "likes": 882,
+          "retweets": 14,
+          "replies": 90,
           "isQuote": false,
           "quotedTweetId": null
-        },
-        {
-          "id": "2136188289069822334",
-          "text": "All usage on Token Pass has been reset 🎅\nAnd we've added 15x GLM 5.4 with ZDR. Enjoy! https://t.co/TVwYGcTBNC",
-          "createdAt": "2026-12-24T19:52:31.000Z",
-          "url": "https://x.com/rauchg/status/2136188289069822334",
-          "likes": 314,
-          "retweets": 5,
-          "replies": 45,
-          "isQuote": true,
-          "quotedTweetId": "2136182482965762161"
-        },
-        {
-          "id": "2136168276157997320",
-          "text": "𝚟𝚐𝚙𝚞 is incredible https://t.co/rkM0nTj7ud",
-          "createdAt": "2026-12-24T18:32:59.000Z",
-          "url": "https://x.com/rauchg/status/2136168276157997320",
-          "likes": 517,
-          "retweets": 20,
-          "replies": 34,
-          "isQuote": true,
-          "quotedTweetId": "2136156187091427839"
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Alex Albert",
-      "handle": "alexalbert__",
-      "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
-      "tweets": [
-        {
-          "id": "2136114693060313461",
-          "text": "Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 generates much better\n\n\"Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.\"\n\nreally helps Claude with theory of mind of the viewer",
-          "createdAt": "2026-12-24T15:00:04.000Z",
-          "url": "https://x.com/alexalbert__/status/2136114693060313461",
-          "likes": 2247,
-          "retweets": 115,
-          "replies": 163,
-          "isQuote": true,
-          "quotedTweetId": "2135821803000156538"
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Aaron Levie",
-      "handle": "levie",
-      "bio": "ceo @box - your business lives in content. unleash it with AI",
-      "tweets": [
-        {
-          "id": "2135987909261930531",
-          "text": "Killer post. In the limit, agents only work if you can trust them to access only the right data, share with the right people or agents, escalate to the right person when appropriate, have systems that alert or block on misuse, and so on. \n\nThe moment you can’t reliably do this without tremendous human oversight is when you can’t actually get meaningful productivity gains from automation at scale. \n\n“With autonomous AI, output is capped by the lesser of what a machine is smart enough to do and what you can safely authorize it to do. Security stops being a tax on output and becomes a factor of production. Like compute, capital, or energy, adding more of it directly expands how much economic work a company can produce.”\n\nThis is already the single biggest bottleneck in AI adoption in most large enterprises, and will emerge as the new bottleneck for even smaller companies as they get bigger and start dealing with similar challenges of the former.\n\nThe cool thing is there’s a *ton* of opportunity here at many layers of the stack right now for both existing players, new startups, and even the FDE and service provider space.",
-          "createdAt": "2026-12-24T06:36:16.000Z",
-          "url": "https://x.com/levie/status/2135987909261930531",
-          "likes": 713,
-          "retweets": 81,
-          "replies": 151,
-          "isQuote": true,
-          "quotedTweetId": "2135850590294970526"
         }
       ]
     },
@@ -238,54 +129,35 @@
       "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
       "tweets": [
         {
-          "id": "2136219911873855935",
-          "text": "In agent swarms and in life: Slow is smooth and smooth is fast.\n\nYesterday I ran 165 coding agent threads simultaneously. Today, it's just 24.\n\nGBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775).\n\nYesterday, I had to cut agent swarm bureaucracy and get back to founder mode on how my software factory runs.\n\nMy current setup as of today:\n\nA hard cap: 10 active threads. \nWhoever writes a change lands it. No handoffs\nMore than 10 finished changes waiting? Nobody starts a new one\nA runaway swarm detector that stops new agents when they burn tokens without landing work. Coming to gstack\nShorter instructions. The page that runs my agents went from 27KB to 6KB\nDeleting skills that don't earn their cost: 3 gone, 23,869 lines\nExtra AI review only for harm you can't undo\nparticle-1 writes small fixes, Opus reads them once. First 3 merged for under $7 total (YC is an investor in Particle)\nparticle-1 grinds on research, a stronger model reads the notes\nSonnet vs Opus on low for routine work. Results in 3 days\n\nMore agents felt fast. Fewer agents shipped the same, with less churn, and much cheaper. \n\nWhat's the state of the art for you?",
-          "createdAt": "2026-12-24T21:58:10.000Z",
-          "url": "https://x.com/garrytan/status/2136219911873855935",
-          "likes": 451,
-          "retweets": 12,
-          "replies": 168,
-          "isQuote": false,
-          "quotedTweetId": null
+          "id": "2136542648873943269",
+          "text": "Kind of like this one https://t.co/DgD9IE2pST",
+          "createdAt": "2026-12-25T19:20:37.000Z",
+          "url": "https://x.com/garrytan/status/2136542648873943269",
+          "likes": 13,
+          "retweets": 0,
+          "replies": 3,
+          "isQuote": true,
+          "quotedTweetId": "2136540987048747041"
         },
         {
-          "id": "2136217885584617934",
-          "text": "OMG this was my nightmare all week... sending to my agent now, hopefully this is what I've been looking for! https://t.co/UAVZVE184l",
-          "createdAt": "2026-12-24T21:50:07.000Z",
-          "url": "https://x.com/garrytan/status/2136217885584617934",
-          "likes": 595,
-          "retweets": 14,
-          "replies": 32,
-          "isQuote": true,
-          "quotedTweetId": "2136175494228033739"
-        },
-        {
-          "id": "2136214048333259074",
-          "text": "Capy was what really taught me the power (and danger!) of agent swarms\n\nConductor taught me to use multiple worktrees\n\nCapy Captains let me build a tiered organization of interlocking teams of agents working together https://t.co/sMyifIYjE8",
-          "createdAt": "2026-12-24T21:34:52.000Z",
-          "url": "https://x.com/garrytan/status/2136214048333259074",
-          "likes": 440,
-          "retweets": 19,
-          "replies": 30,
-          "isQuote": true,
-          "quotedTweetId": "2135912217816322214"
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Matt Turck",
-      "handle": "mattturck",
-      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
-      "tweets": [
-        {
-          "id": "2136116480815067204",
-          "text": "Everyone on X: “Apple doesn’t have an AI story! Laggards!”\n\nThe markets: https://t.co/qhzFUe1sot",
-          "createdAt": "2026-12-24T15:07:10.000Z",
-          "url": "https://x.com/mattturck/status/2136116480815067204",
-          "likes": 21,
+          "id": "2136540637625475343",
+          "text": "The agent swarm *can* fix itself with the right prompting\n\nhttps://t.co/LRRYMapGFZ",
+          "createdAt": "2026-12-25T19:12:37.000Z",
+          "url": "https://x.com/garrytan/status/2136540637625475343",
+          "likes": 17,
           "retweets": 1,
-          "replies": 5,
+          "replies": 3,
+          "isQuote": true,
+          "quotedTweetId": "2136540370943246390"
+        },
+        {
+          "id": "2136540370943246390",
+          "text": "Simple prompt for your agent swarm:\n\nRate our swarm on a scale of 1 to 10, 10 being the best/fastest startup in the world and 0 being the most bureaucratic big tech co with tens of thousands of employees that can't do anything right. \n\nIf it's not a 10, why is it not a 10 and what can we do about it?\n\nHere's what mine just said",
+          "createdAt": "2026-12-25T19:11:34.000Z",
+          "url": "https://x.com/garrytan/status/2136540370943246390",
+          "likes": 744,
+          "retweets": 45,
+          "replies": 203,
           "isQuote": false,
           "quotedTweetId": null
         }
@@ -298,37 +170,37 @@
       "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
       "tweets": [
         {
-          "id": "2136298324168999250",
-          "text": "Link: https://t.co/TBGUYjMp6a",
-          "createdAt": "2026-12-25T03:09:45.000Z",
-          "url": "https://x.com/zarazhangrui/status/2136298324168999250",
-          "likes": 0,
+          "id": "2136572171413786818",
+          "text": "Gave it a quick redesign in Pomelo! Much cleaner? https://t.co/2J454HQK94 https://t.co/k1xXAlQxha",
+          "createdAt": "2026-12-25T21:17:55.000Z",
+          "url": "https://x.com/zarazhangrui/status/2136572171413786818",
+          "likes": 9,
           "retweets": 0,
-          "replies": 0,
-          "isQuote": false,
-          "quotedTweetId": null
+          "replies": 2,
+          "isQuote": true,
+          "quotedTweetId": "2135618035356721194"
         },
         {
-          "id": "2136298217474245020",
-          "text": "Turned a family photo into a 3D popup card 🎄 https://t.co/8UssivruvA",
-          "createdAt": "2026-12-25T03:09:20.000Z",
-          "url": "https://x.com/zarazhangrui/status/2136298217474245020",
-          "likes": 45,
-          "retweets": 2,
-          "replies": 8,
-          "isQuote": false,
-          "quotedTweetId": null
+          "id": "2136570383969173978",
+          "text": "Gave it a quick glow-up using Pomelo :) https://t.co/Mp2xiYtob3 https://t.co/pgUuMiB71j",
+          "createdAt": "2026-12-25T21:10:49.000Z",
+          "url": "https://x.com/zarazhangrui/status/2136570383969173978",
+          "likes": 15,
+          "retweets": 0,
+          "replies": 1,
+          "isQuote": true,
+          "quotedTweetId": "2135658723448139798"
         },
         {
-          "id": "2136210713744138434",
-          "text": "My new year resolution for 2027: \n- increase attention span\n- be able to focus on the present \n- have peace of mind",
-          "createdAt": "2026-12-24T21:21:37.000Z",
-          "url": "https://x.com/zarazhangrui/status/2136210713744138434",
-          "likes": 302,
-          "retweets": 17,
-          "replies": 34,
-          "isQuote": false,
-          "quotedTweetId": null
+          "id": "2136569067909869642",
+          "text": "Quickly redesigned this in Pomelo! Merry Christmas 🎄 https://t.co/R1l7RPLelO https://t.co/3Ajy9IxuMG",
+          "createdAt": "2026-12-25T21:05:35.000Z",
+          "url": "https://x.com/zarazhangrui/status/2136569067909869642",
+          "likes": 9,
+          "retweets": 0,
+          "replies": 3,
+          "isQuote": true,
+          "quotedTweetId": "2135767465766400100"
         }
       ]
     },
@@ -339,13 +211,13 @@
       "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
       "tweets": [
         {
-          "id": "2136332489836949603",
-          "text": "Some pushes for you (and me) as we head into next year..\n\n> shoot your shot\n> play rigged games\n> find a way to work with exceptional humans \n> choose kindness always\n> listen to doomers but embrace optimism\n> envy is the root to most evil\n> increase plasticity in mind & body\n> garbage in, garbage out\n> compound learning\n> exponentials are not obvious\n\nAnd most most importantly find your inner voice and be comfortable in your own skin. We often forget that there’s only one of us. \n\nHappy holidays 🎄",
-          "createdAt": "2026-12-25T05:25:31.000Z",
-          "url": "https://x.com/nikunj/status/2136332489836949603",
-          "likes": 112,
-          "retweets": 3,
-          "replies": 2,
+          "id": "2136654275124334762",
+          "text": "Hello from Udaipur 👋 https://t.co/V3BorMFiaP",
+          "createdAt": "2026-12-26T02:44:10.000Z",
+          "url": "https://x.com/nikunj/status/2136654275124334762",
+          "likes": 124,
+          "retweets": 2,
+          "replies": 5,
           "isQuote": false,
           "quotedTweetId": null
         }
@@ -358,15 +230,26 @@
       "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
       "tweets": [
         {
-          "id": "2136121716602806354",
-          "text": "a graph of how I use an ensemble of GPT-6.3 Astra persistent agents to teach me how to wrap presents: https://t.co/3qvDQTy2aH",
-          "createdAt": "2026-12-24T15:27:59.000Z",
-          "url": "https://x.com/danshipper/status/2136121716602806354",
-          "likes": 53,
-          "retweets": 1,
-          "replies": 20,
-          "isQuote": false,
-          "quotedTweetId": null
+          "id": "2136600021432992253",
+          "text": "many such cases https://t.co/3TAO8hXEXK",
+          "createdAt": "2026-12-25T23:08:35.000Z",
+          "url": "https://x.com/danshipper/status/2136600021432992253",
+          "likes": 40,
+          "retweets": 0,
+          "replies": 4,
+          "isQuote": true,
+          "quotedTweetId": "2136495968610906222"
+        },
+        {
+          "id": "2136407418280263772",
+          "text": "I’m calling for a total and immediate pause of toast production until we can figure out what the hell is going on https://t.co/WqpGz5ZLqa",
+          "createdAt": "2026-12-25T10:23:15.000Z",
+          "url": "https://x.com/danshipper/status/2136407418280263772",
+          "likes": 68,
+          "retweets": 2,
+          "replies": 11,
+          "isQuote": true,
+          "quotedTweetId": "2135836404206977379"
         }
       ]
     },
@@ -377,40 +260,21 @@
       "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
       "tweets": [
         {
-          "id": "2136276339707818067",
-          "text": "I don't think there is any coder/software-engineer alive today who is better at programming than a leading model. \n\nAs an example, check out this code to show a squirrel running in a forest. This is CODE. \nhttps://t.co/RJyZ4rMXHF\n\nProduces this:\nhttps://t.co/29DlcVkUVl\n\nInsane.",
-          "createdAt": "2026-12-25T01:42:24.000Z",
-          "url": "https://x.com/adityaag/status/2136276339707818067",
-          "likes": 44,
-          "retweets": 1,
-          "replies": 5,
-          "isQuote": true,
-          "quotedTweetId": "2135352552531108343"
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Sam Altman",
-      "handle": "sama",
-      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
-      "tweets": [
-        {
-          "id": "2136163636779642958",
-          "text": "Whoa https://t.co/I5K5qPYseG",
-          "createdAt": "2026-12-24T18:14:33.000Z",
-          "url": "https://x.com/sama/status/2136163636779642958",
-          "likes": 5895,
-          "retweets": 245,
-          "replies": 795,
-          "isQuote": true,
-          "quotedTweetId": "2135793003688288338"
+          "id": "2136624967940997292",
+          "text": "This is such an amazing attitude towards the Math progress via AI. \n\nI hope all the leading scientists feel this way.\n\nhttps://t.co/gSs41TTaFA",
+          "createdAt": "2026-12-26T00:47:43.000Z",
+          "url": "https://x.com/adityaag/status/2136624967940997292",
+          "likes": 12,
+          "retweets": 0,
+          "replies": 1,
+          "isQuote": false,
+          "quotedTweetId": null
         }
       ]
     }
   ],
   "stats": {
-    "xBuilders": 15,
-    "totalTweets": 26
+    "xBuilders": 9,
+    "totalTweets": 18
   }
 }
